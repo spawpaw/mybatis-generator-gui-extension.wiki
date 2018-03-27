@@ -1,6 +1,6 @@
 ## How To Run
 
-* [方式一：自助构建](./clone-repo-and-run) [![english-version](https://img.shields.io/badge/✓-en-blue.svg)](./clone-repo-and-run-en)
+* [方式一：自助构建](./Clone-Repo-And-Run) [![english-version](https://img.shields.io/badge/✓-en-blue.svg)](./Clone-Repo-And-Run-en)
 * [方式二：下载可执行jar包](./download-exec-jar)
 
 ## Customization Guide
