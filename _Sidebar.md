@@ -22,6 +22,7 @@
 
 * [FAQ](./FAQ)
 * [Submit an issue](./issues/new)
+* [Sponsors](./sponsors)
 
 ## Information
 
