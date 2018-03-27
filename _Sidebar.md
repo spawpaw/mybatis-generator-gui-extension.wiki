@@ -5,16 +5,17 @@
 
 ## Customization Guide
 
-* [New Connection](./create-connection)
-* [Selcet A Table](./select-table)
-* [Settings](./settings)
+* [1.New Connection](./create-connection)
+* [2.Selcet A Table](./select-table)
+* [3.Settings](./settings)
   * [Basic Setting](./settings)
   * [Mapper](./settings-dao)
   * [Entity](./settings-entity)
   * [Comment](./settings-entity)
   * [Cache](./settings-entity)
   * [MVC* Generator](./settings-entity)
-
+* [4.Customize Columns](./customize-columns)
+* [5.Generate](/generate-codes)
 
 ## Communication
 
