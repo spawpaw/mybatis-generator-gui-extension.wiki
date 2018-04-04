@@ -1,7 +1,8 @@
 ## 一、下载源代码
 
 - [下载源代码压缩包（主分支）](https://github.com/spawpaw/mybatis-generator-gui-extension/archive/master.zip)  
-- [使用git克隆项目源代码](https://github.com/spawpaw/mybatis-generator-gui-extension.git)
+- 使用git克隆项目源代码
+   `https://github.com/spawpaw/mybatis-generator-gui-extension.git`
 
 ## 二、运行
 
