@@ -5,7 +5,7 @@
 
 ## 使用方式
 
-* [1.新建数据库连接](./create-connection)
+* [1.新建数据库连接](./新建数据库连接)
 * [2.选择一个表](./select-table)
 * [3.设置](./settings)
   * [Basic Setting](./settings)
