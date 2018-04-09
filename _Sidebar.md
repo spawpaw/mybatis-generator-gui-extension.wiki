@@ -21,7 +21,7 @@
 ## Communication
 
 * [FAQ](./FAQ)
-* [Submit an issue](./issues/new)
+* [Submit an issue](https://github.com/spawpaw/mybatis-generator-gui-extension/issues/new)
 * [Sponsors](./sponsors)
 
 ## Information
