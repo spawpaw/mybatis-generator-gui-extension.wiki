@@ -6,12 +6,12 @@
 ## 使用方式
 
 * [1.新建数据库连接](./新建数据库连接)
-* [2.选择一个表](./select-table)
-* [3.设置](./settings)
-  * [Basic Setting](./settings)
-  * [Mapper](./settings-dao)  
-    * [PagePlugin](./page-plugin)
-  * [Entity](./settings-entity)
+* [2.选择一个表](./选择一个表)
+* [3.设置](./设置)
+  * [基础设置](./settings)
+  * [DAO设置](./settings-dao)  
+    * [分页插件](./page-plugin)
+  * [实体设置](./settings-entity)
   * [Comment](./settings-entity)
   * [Cache](./settings-entity)
   * [MVC* Generator](./settings-entity)
