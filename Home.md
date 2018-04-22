@@ -1,4 +1,59 @@
 Welcome to the mybatis-generator-gui-extension wiki!  
 
+## 运行
 
-wiki页面正在构建中~
+* [方式一：自助构建](./下载源代码并运行)
+* [方式二：下载可执行jar包](./下载可执行jar包)
+
+## 使用方式
+
+* [1.新建数据库连接](./新建数据库连接)
+* [2.选择一个表](./选择一个表)
+* [3.设置](./设置)
+* [4.自定义列](./自定义列)
+* [5.生成代码](./生成代码)
+
+## 交流
+
+* [FAQ](./FAQ)
+* [提交issue](https://github.com/spawpaw/mybatis-generator-gui-extension/issues/new)
+* [捐赠者](./sponsors)
+
+## 其他
+
+* [Change Log](./CHANGELOG.md)
+
+<!--
+# English Wiki
+## How To Run
+
+* [方式一：自助构建](./Clone-Repo-And-Run) [![english-version](https://img.shields.io/badge/✓-en-blue.svg)](./Clone-Repo-And-Run-en)
+* [方式二：下载可执行jar包](./Download-Executable-Jar)
+
+## Customization Guide
+
+* [1.New Connection](./create-connection)
+* [2.Selcet A Table](./select-table)
+* [3.Settings](./settings)
+  * [Basic Setting](./settings)
+  * [Mapper](./settings-dao)  
+    * [PagePlugin](./page-plugin)
+  * [Entity](./settings-entity)
+  * [Comment](./settings-entity)
+  * [Cache](./settings-entity)
+  * [MVC* Generator](./settings-entity)
+* [4.Customize Columns](./customize-columns)
+* [5.Generate](/generate-codes)
+
+## Communication
+
+- [FAQ](./FAQ)
+   - [关于分页插件](./关于分页插件)
+- [Submit an issue](https://github.com/spawpaw/mybatis-generator-gui-extension/issues/new)
+- [Sponsors](./sponsors)
+
+## Information
+
+* [Change Log](./CHANGELOG.md)
+
+-->
