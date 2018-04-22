@@ -46,6 +46,7 @@
 ## Communication
 
 * [FAQ](./FAQ)
+   * [关于分页插件](./关于分页插件)
 * [Submit an issue](https://github.com/spawpaw/mybatis-generator-gui-extension/issues/new)
 * [Sponsors](./sponsors)
 
