@@ -13,7 +13,7 @@
 
 ## 交流
 
-* [FAQ](./FAQ)
+* [常见问题FAQ](./FAQ)
 * [提交issue](https://github.com/spawpaw/mybatis-generator-gui-extension/issues/new)
 * [捐赠者](./sponsors)
 
